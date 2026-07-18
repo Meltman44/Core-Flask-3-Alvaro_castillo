@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    padding-top: 30px;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: beige;
+}
+
+button{
+    padding: 15px;
+    background-color: greenyellow;
+    font-weight: bold;
+    box-shadow: 5px 5px 0px 0px #888888;
+}
+
+input{
+    width: 500px;
+    height: 40px;
+}
+

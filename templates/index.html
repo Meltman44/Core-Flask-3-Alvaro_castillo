@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Contador de Visitas: {{n}}</h1>
+
+    <form action="/sumar_dos">
+        <button>+2 Visitas</button>
+    </form>
+
+    <form action="/reiniciar">
+        <button>Reiniciar Contador de Visitas</button>
+    </form>
+
+    <form action="/personalizada">
+        <input name="cantidad" type="number" placeholder="Ingrese Cantidad">
+        <button>Enviar</button>
+    </form>
+
+    <h2>Cantidad de Veces Reiniciado: {{ reinicios }}</h2>
+</body>
+</html>
